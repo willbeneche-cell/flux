@@ -360,4 +360,4 @@ function Flux:CreateWindow(title)
 
     return Window
 end
-
+return Flux
